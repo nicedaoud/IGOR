@@ -1,4 +1,3 @@
-```python
 import streamlit as st
 st.set_page_config(page_title="Igor - Ton tuteur espiègle", page_icon="🧠")
 st.title("🧠 Igor - Ton tuteur russe espiègle")
